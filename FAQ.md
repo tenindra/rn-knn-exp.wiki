@@ -1,4 +1,4 @@
-This pages lists some of recurring questions and issues when using this project. If you cannot find an answer here please contact us.
+This pages lists some recurring questions and issues when using this project. If you cannot find an answer here please contact us.
 
 1. **Program compiled successfully, but when I try to run I get "error while loading shared libraries" relating to Boost and/or METIS.**
 
